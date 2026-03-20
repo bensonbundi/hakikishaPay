@@ -31,8 +31,8 @@ const AuthContext = createContext<AuthContextType>({
     signOut: async () => { },
 });
 
-const KINDE_DOMAIN = process.env.EXPO_PUBLIC_KINDE_DOMAIN || 'mpesanotifier.kinde.com';
-const KINDE_CLIENT_ID = process.env.EXPO_PUBLIC_KINDE_CLIENT_ID || 'your_kinde_client_id';
+const KINDE_DOMAIN = process.env.EXPO_PUBLIC_KINDE_DOMAIN || 'hakikisha.kinde.com';
+const KINDE_CLIENT_ID = process.env.EXPO_PUBLIC_KINDE_CLIENT_ID || '989f1dcf50e74162a21b4a49e30fc458';
 const USER_STORAGE_KEY = '@mpesa_kinde_user';
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
@@ -40,7 +40,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     const [isLoading, setIsLoading] = useState(true);
 
     const redirectUri = AuthSession.makeRedirectUri({
-        scheme: 'mpesanotifier',
+        scheme: 'hakikisha-paynotifier',
         path: 'auth',
     });
 

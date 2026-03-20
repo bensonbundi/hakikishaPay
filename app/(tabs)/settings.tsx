@@ -264,7 +264,7 @@ export default function SettingsScreen() {
                     </TouchableOpacity>
                 </View>
 
-                <Text style={styles.versionText}>M-Pesa Notifier v1.0.0</Text>
+                <Text style={styles.versionText}>Hakikisha Payment Notifier v1.0.0</Text>
 
                 <View style={{ height: spacing.xl }} />
             </ScrollView>

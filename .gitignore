@@ -1,3 +1,4 @@
 node_modules
 .env.local
 expo-env.d.ts
+.expo/

@@ -1,13 +1,12 @@
 {
     "expo": {
-        "name": "M-Pesa Notifier",
-        "slug": "mpesa-notifier",
+        "name": "Hakikisha Payment Notifier",
+        "slug": "hakikisha-pay-notifier",
         "version": "1.0.0",
         "orientation": "portrait",
         "icon": "./assets/images/icon.png",
-        "scheme": "mpesanotifier",
+        "scheme": "hakikisha-paynotifier",
         "userInterfaceStyle": "automatic",
-        "newArchEnabled": true,
         "splash": {
             "image": "./assets/images/splash-icon.png",
             "resizeMode": "contain",

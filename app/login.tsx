@@ -28,7 +28,7 @@ export default function LoginScreen() {
                             <Text style={styles.mpesaBadgeText}>M</Text>
                         </View>
                     </View>
-                    <Text style={styles.appName}>M-Pesa Notifier</Text>
+                    <Text style={styles.appName}>Hakikisha Payment Notifier</Text>
                     <Text style={styles.tagline}>Smart payment tracking & notifications</Text>
                 </View>
 
